@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daniel Carrillos Seguí | Neurotechnology, BCI & Computational Neuroscience</title>
+<meta name="description" content="Biomedical Engineer, M.Sc. in Neurotechnology. AI applied to Brain-Computer Interfaces and Computational Neuroscience.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #ffffff;
+    --fg: #111111;
+    --muted: #555555;
+    --rule: #111111;
+    --link: #111111;
+    --font: "Montserrat", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #121212; --fg: #f1f1f1; --muted: #b0b0b0; --rule: #f1f1f1; --link: #f1f1f1;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #121212; --fg: #f1f1f1; --muted: #b0b0b0; --rule: #f1f1f1; --link: #f1f1f1;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font-family: var(--font); font-size: 16px; line-height: 1.65;
+  }
+  a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  a:hover { text-decoration-thickness: 2px; }
+  :focus-visible { outline: 2px solid var(--fg); outline-offset: 3px; }
+  main { max-width: 860px; margin: 0 auto; padding: 48px 24px 72px; }
+
+  /* Header: name between two rules, matching the CV */
+  .name-row { display: flex; align-items: center; gap: 20px; }
+  .name-row::before, .name-row::after { content: ""; flex: 1; height: 2px; background: var(--rule); }
+  h1 { margin: 0; font-size: clamp(1.5rem, 4.6vw, 2.4rem); font-weight: 700; letter-spacing: 0.01em; white-space: nowrap; }
+  .tagline { text-align: center; margin: 12px 0 4px; color: var(--muted); font-weight: 500; }
+  .contact { text-align: center; margin: 0; font-size: 0.95rem; }
+  .contact a { margin: 0 6px; }
+
+  nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 20px; margin: 22px 0 0; font-size: 0.9rem; font-weight: 600; }
+  nav a { text-decoration: none; padding: 4px 0; border-bottom: 2px solid transparent; }
+  nav a:hover { border-bottom-color: var(--fg); }
+
+  /* Sections: centered title with bottom rule, matching the CV */
+  section { margin-top: 44px; scroll-margin-top: 16px; }
+  h2 {
+    text-align: center; font-size: 1.05rem; font-weight: 700; letter-spacing: 0.04em;
+    text-transform: uppercase; margin: 0 0 18px; padding-bottom: 8px; border-bottom: 2px solid var(--rule);
+  }
+  p { margin: 0 0 12px; }
+
+  .entry { margin-bottom: 26px; }
+  .entry-head { display: flex; justify-content: space-between; align-items: baseline; gap: 6px 16px; flex-wrap: wrap; }
+  .entry h3 { margin: 0; font-size: 1.02rem; font-weight: 700; }
+  .date { color: var(--muted); font-size: 0.92rem; white-space: nowrap; }
+  .role { font-style: italic; margin: 0 0 6px; }
+  .who { color: var(--muted); font-size: 0.92rem; margin: 0 0 6px; }
+  ul { margin: 0; padding-left: 20px; }
+  li { margin-bottom: 7px; }
+  li::marker { color: var(--fg); }
+
+  .edu { display: flex; justify-content: space-between; gap: 6px 16px; flex-wrap: wrap; margin-bottom: 14px; }
+  .edu .uni { color: var(--muted); }
+  .edu strong { display: block; font-size: 1.02rem; }
+
+  dl { margin: 0; }
+  dt { font-weight: 700; margin-top: 12px; }
+  dd { margin: 2px 0 0; }
+
+  footer { margin-top: 56px; text-align: center; color: var(--muted); font-size: 0.85rem; }
+  @media (max-width: 560px) {
+    main { padding: 32px 18px 56px; }
+    .name-row { gap: 12px; }
+    h1 { white-space: normal; text-align: center; }
+    .name-row::before, .name-row::after { display: none; }
+    .date { white-space: normal; }
+  }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="name-row"><h1>Daniel Carrillos Seguí</h1></div>
+    <p class="tagline">Biomedical Engineer | Researcher in Neurotechnology, BCI & Computational Neuroscience</p>
+    <p class="contact">
+      <a href="mailto:danielcarrillossegui@gmail.com">danielcarrillossegui@gmail.com</a> |
+      <a href="https://linkedin.com/in/danielcarrillossegui" rel="noopener">LinkedIn</a> |
+      <a href="https://github.com/danielcarrilloss" rel="noopener">GitHub</a>
+    </p>
+    <nav aria-label="Sections">
+      <a href="#summary">Summary</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#languages">Languages</a>
+    </nav>
+  </header>
+
+  <section id="summary">
+    <h2>Summary</h2>
+    <p>Biomedical Engineer, M.Sc. in Neurotechnology, and Ph.D. candidate, focused on developing Artificial Intelligence models in Python applied to Brain-Computer Interfaces (BCIs), Computational Neuroscience, and closed-loop cortical visual neuroprostheses. My background combines multimodal electrophysiological recording (EEG, EMG, IMU), real-time acquisition software, and bio-inspired models (Spiking RNNs, VAEs) to analyze neural activity and design in silico stimulation.</p>
+  </section>
+
+  <section id="experience">
+    <h2>Professional Experience</h2>
+
+    <article class="entry">
+      <div class="entry-head"><h3>Bioengineering Institute | Elche, Spain</h3><span class="date">November 2026 - Present</span></div>
+      <p class="role">PhD Candidate</p>
+      <p class="who">Supervision: Dr. Eduardo Fernández Jover</p>
+      <ul>
+        <li>Adapted and executed Spiking RNNs in High-Performance Computing (HPC) environments, targeting memory and cognitive connectivity, based on code by Bellec et al. (bioRxiv, 2025).</li>
+        <li>Analyzed gradients of trained models to design <em>in silico</em> optogenetic stimulation patterns that maximize effects on neuronal subsets involved in short-term memory.</li>
+        <li>Analyzed Variational Autoencoders (VAEs) in PyTorch with bidirectional LSTMs to compress temporal spike rasters into latent spaces.</li>
+      </ul>
+    </article>
+
+    <article class="entry">
+      <div class="entry-head"><h3>Institut Pasteur | Paris, France</h3><span class="date">May 2026 - August 2026</span></div>
+      <p class="role">Research Intern</p>
+      <p class="who">Supervision: Drs. Brice Bathellier and Alessio Quaresima</p>
+      <ul>
+        <li>Adapted and executed Spiking RNNs in High-Performance Computing (HPC) environments, targeting memory and cognitive connectivity, based on code by Bellec et al. (bioRxiv, 2025).</li>
+        <li>Analyzed gradients of trained models to design <em>in silico</em> optogenetic stimulation patterns that maximize effects on neuronal subsets involved in short-term memory.</li>
+        <li>Analyzed Variational Autoencoders (VAEs) in PyTorch with bidirectional LSTMs to compress temporal spike rasters into latent spaces.</li>
+      </ul>
+    </article>
+
+    <article class="entry">
+      <div class="entry-head"><h3>Universidad Politécnica de Madrid | Madrid, Spain</h3><span class="date">January 2026 - May 2026</span></div>
+      <p class="role">Research Intern</p>
+      <p class="who">Supervision: Drs. Ignacio Oropesa, Giorgos Kontaxakis and Enrique J. Gómez Aguilera</p>
+      <ul>
+        <li>Designed and validated a trimodal BCI to decode silent speech: 32-channel EEG, 5-channel EMG, and four 9-axis IMU sensors to classify 10 commands from lip movement.</li>
+        <li>Designed the experimental paradigm using PsychoPy and collected and preprocessed a novel dataset of 20 subjects across 41 recording sessions.</li>
+        <li>Developed and benchmarked Deep Learning fusion architectures against classical Machine Learning models, achieving 76% accuracy.</li>
+        <li>Built a signal acquisition and processing framework using Lab Streaming Layer (LSL) for synchronized multimodal recording and modality-specific preprocessing pipelines, both real-time and offline.</li>
+      </ul>
+    </article>
+
+    <article class="entry">
+      <div class="entry-head"><h3>Facephi Biometría | Alicante, Spain</h3><span class="date">June 2025 - September 2025</span></div>
+      <p class="role">Technical Support</p>
+      <ul>
+        <li>Provided customer support and collaborated within teams in high-pressure environments.</li>
+        <li>Resolved technical issues and incidents through ticketing systems using Microsoft and Atlassian tools.</li>
+      </ul>
+    </article>
+
+    <article class="entry">
+      <div class="entry-head"><h3>University of Alicante | Alicante, Spain</h3><span class="date">January 2025 - June 2025</span></div>
+      <p class="role">Research Intern</p>
+      <p class="who">Supervision: Drs. Joan B. Soriano, Julio Ancochea, and Daniel Ruiz Fernández</p>
+      <ul>
+        <li>Developed a connectivity application for spirometers providing intuitive access to results and integrating an AI system to analyze spirometric and clinical data for respiratory disease detection.</li>
+        <li>Presented the project at major events (Digitaliza Madrid, Hospital de la Princesa, etc.).</li>
+      </ul>
+    </article>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div class="edu"><div><strong>PhD in Bioengineering</strong><span class="uni">Bioengineering Institute - Miguel Hernández University</span></div><span class="date">2026 - 2030</span></div>
+    <div class="edu"><div><strong>M.Sc. in Neurotechnology</strong><span class="uni">Polytechnic University of Madrid</span></div><span class="date">2025 - 2026</span></div>
+    <div class="edu"><div><strong>B.Sc. in Biomedical Engineering</strong><span class="uni">University of Alicante</span></div><span class="date">2021 - 2025</span></div>
+  </section>
+
+  <section id="skills">
+    <h2>Technical Skills</h2>
+    <dl>
+      <dt>Software Development & Data Analysis</dt>
+      <dd>Python (PyTorch, TensorFlow, Scikit-learn, NumPy, Pandas, Matplotlib, MNE), MATLAB, Java, JavaScript, C++, Git, SPSS.</dd>
+      <dt>AI & Bio-inspired Models</dt>
+      <dd>Deep generative models (VAEs), Spiking NNs and bio-inspired RNNs, Domain Adaptation (DANN), multimodal fusion architectures, Machine Learning, Deep Learning.</dd>
+      <dt>Electrophysiology & Signal Acquisition</dt>
+      <dd>EEG, EMG, IMU; Lab Streaming Layer (LSL); MNE-Python; experimental design with PsychoPy; neuroimaging (SPM); neural population dynamics.</dd>
+    </dl>
+  </section>
+
+  <section id="languages">
+    <h2>Languages</h2>
+    <p>Spanish, English (C1, Cambridge), Valencian (C1, JQCV), French (B2, Alliance Française), German (A1, Goethe).</p>
+  </section>
+
+  <footer>
+    <p>© <span id="year">2026</span> Daniel Carrillos Seguí</p>
+  </footer>
+</main>
+<script>
+  try { document.getElementById("year").textContent = new Date().getFullYear(); } catch (e) {}
+</script>
+</body>
+</html>
